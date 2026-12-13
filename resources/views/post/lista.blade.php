@@ -1,6 +1,6 @@
 @extends('layout.layout')
 @section('tytul', '- Lista postów')
-@section('podtytul', 'Posty')
+@section('podtytul', 'Lista Postów')
 @section('tresc')
     {{-- @dump($posty) --}}
     @auth

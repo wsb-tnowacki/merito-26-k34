@@ -33,7 +33,8 @@ class PostFactory extends Factory
              //'email' => $pelnyEmail,
              'tresc' => fake('pl_PL')->realTextBetween(200,500),
              'created_at' => fake()->dateTime(),
-             'user_id' => User::factory()
+             // jeżeli istnieje relacja user() w modelu Post to można tak:
+            'user_id' => User::factory(), // i wtedy w seederze można wykorzystać $users = User::all(); Post::factory(50)->recycle($users)->create();
         ];
     }
 }
